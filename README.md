@@ -1,7 +1,7 @@
-echo "# OPI_lab7" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/lerapastuhova22-del/OPI_lab7.git
-git push -u origin main
+# mytest
+Пастухова
+Валерия
+Игоревна
+ИСиТ
+Введение в Разработку ПО
+курс 1, группа 1, подгруппа 2
